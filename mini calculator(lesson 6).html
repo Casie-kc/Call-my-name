@@ -1,0 +1,47 @@
+Mini project (Calculator)
+
+<script>
+
+var number1 = prompt("Enter the first number!");
+//prompt will show the popup asking the user to enter the first number 
+//variable will be saved as number1 in the computer
+
+number1 = Number(number1);
+//Since the first number that the user enter will be the string
+//So we use Number() to change it to a number
+
+var operator = prompt ("Enter the operator (+, -, *, /)");
+//ask the user whihc mathematical opeartor they want to use
+
+var number2 = prompt("Enter the second number!");
+//ask for the second number
+
+number2 = Number(number2);
+//save it as from string to number
+
+//now we will use if-else statement to do the calculation
+if (operator == "+"){
+result = number1 + number2;
+} 
+else if (operator == "-"){
+result = number1 - number2;
+}  
+else if (operator == "*"){
+result = number1 * number2;
+}
+else if (operator == "/"){
+result = number1 / number2;
+}
+else {
+result = "error";
+}
+
+//now write the output
+document.write("The result is" + " " + result);
+
+//do not forget to put "error" statement of the user enter string or nothing
+//use console.log to log it to console 
+
+console.log(result);
+
+</script>
